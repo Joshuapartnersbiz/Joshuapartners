@@ -276,13 +276,14 @@
     footer p { color: var(--gray); font-size: 12px; letter-spacing: 0.1em; }
     footer .logo { font-size: 16px; }
     .nav-links { display: flex; gap: 32px; align-items: center; }
-    .nav-link-recruitment {
-      color: var(--gold);
+    .nav-link {
+      color: var(--gray);
       text-decoration: none;
       font-size: 13px;
       letter-spacing: 0.12em;
       text-transform: uppercase;
     }
+    .nav-link:hover { color: var(--gold); }
     @keyframes fadeUp {
       from { opacity: 0; transform: translateY(30px); }
       to { opacity: 1; transform: translateY(0); }
@@ -305,9 +306,9 @@
 </head>
 <body>
   <nav>
-    <a href="#" class="logo">Joshua <span>Partners</span></a>
+    <a href="index.html" class="logo">Joshua <span>Partners</span></a>
     <div class="nav-links">
-      <a href="recruitment.html" class="nav-link-recruitment">Recruitment</a>
+      <a href="recruitment.html" class="nav-link">Recruitment</a>
       <a href="#contact">Get in Touch</a>
     </div>
   </nav>
@@ -476,7 +477,7 @@
   </section>
 
   <footer>
-    <a href="#" class="logo">Joshua <span>Partners</span></a>
+    <a href="index.html" class="logo">Joshua <span>Partners</span></a>
     <p>Joshua Partners. Remote-First. Global Reach.</p>
     <p style="color: #333; font-size: 11px;">Lead Generation · Recruitment · Market Intelligence</p>
   </footer>
